@@ -9,7 +9,7 @@ export default function testSentences(language, nlp) {
         try {
           const { passed, sentence, differences } = checkSpec(nlp, spec)
           const detail = differences.length > 0 ? ` — ${differences.join('; ')}` : ''
-          t.equal(passed, true, `${sentence}${detail}`)
+          t.equal(passed, true, `${spec}`)
         } catch (error) {
           // t.fail(`${location} — ${spec} — ${error.message}`)
         }

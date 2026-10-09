@@ -12,6 +12,7 @@
   "scripts": {
     "lint": "eslint .",
     "test": "tape 'test/??.js' | tap-dancer",
+    "test:all": "node test/score.js",
     "test:score": "node test/score.js",
     "test:en": "tape 'test/en.js' | tap-dancer",
     "test:de": "tape 'test/de.js' | tap-dancer",
@@ -24,7 +25,7 @@
   },
   "keywords": [],
   "devDependencies": {
-    "compromise": "^14.17.0",
+    "compromise": "^14.18.0",
     "de-compromise": "^0.1.1",
     "es-compromise": "^0.3.1",
     "fr-compromise": "^0.3.1",
@@ -32,7 +33,7 @@
     "ja-compromise": "^0.1.0",
     "pt-compromise": "^0.0.5",
     "ru-compromise": "^0.0.4",
-    "tap-dancer": "^0.4.3",
+    "tap-dancer": "^0.4.4",
     "tape": "^5.10.2"
   }
 }

@@ -208,8 +208,8 @@ importers:
   .:
     devDependencies:
       compromise:
-        specifier: ^14.17.0
-        version: 14.17.0
+        specifier: ^14.18.0
+        version: 14.18.0
       de-compromise:
         specifier: ^0.1.1
         version: 0.1.1
@@ -232,8 +232,8 @@ importers:
         specifier: ^0.0.4
         version: 0.0.4
       tap-dancer:
-        specifier: ^0.4.3
-        version: 0.4.3
+        specifier: ^0.4.4
+        version: 0.4.4
       tape:
         specifier: ^5.10.2
         version: 5.10.2
@@ -298,6 +298,10 @@ packages:
     resolution: {integrity: sha512-zw9iEcts/8tMDASNopMQEs3Pclkx2Xk7XCltAb/oV1LEZcCQpDaalAtFmvuxYo+wnVDsW3H3oT16mw9qVHpkqA==}
     engines: {node: '>=12.0.0'}
 
+  compromise@14.18.0:
+    resolution: {integrity: sha512-SCNTeMZN8ZnvDz96igAjV2QuvvmcKA1bVDbFr8IH672Ec9w+fTSxixIPGgrlivaxU+jyk/Ei3AT3gGtP23n6Vg==}
+    engines: {node: '>=18'}
+
   concat-map@0.0.1:
     resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
 
@@ -342,6 +346,10 @@ packages:
 
   efrt@2.7.0:
     resolution: {integrity: sha512-/RInbCy1d4P6Zdfa+TMVsf/ufZVotat5hCw3QXmWtjU+3pFEOvOQ7ibo3aIxyCJw2leIeAMjmPj+1SLJiCpdrQ==}
+    engines: {node: '>=12.0.0'}
+
+  efrt@2.9.0:
+    resolution: {integrity: sha512-ZMAvlcu4AfmtJ4K/0hs0uofVUZPSeLG/w4yOyZawQLl9YEy8iDKIxIIPsUAlS907clC7bgD17e73vi5unwNE/g==}
     engines: {node: '>=12.0.0'}
 
   es-abstract-get@1.0.0:
@@ -443,6 +451,10 @@ packages:
   grad-school@0.0.5:
     resolution: {integrity: sha512-rXunEHF9M9EkMydTBux7+IryYXEZinRk6g8OBOGDBzo/qWJjhTxy86i5q7lQYpCLHN8Sqv1XX3OIOc7ka2gtvQ==}
     engines: {node: '>=8.0.0'}
+
+  grad-school@0.0.9:
+    resolution: {integrity: sha512-/aoG9CJz/1gB7x5XKp9i7ggA4k+MqZD7Neph3crfrOLWERkeJFXDXzNefvPW0j97iGTNYqTL+rpBEcz83MTmZw==}
+    engines: {node: '>=12'}
 
   has-bigints@1.1.0:
     resolution: {integrity: sha512-R3pbpkcIqv2Pm3dUwgjclDRVmWpTJW2DcMzcIhEXEx1oh/CEMObMm3KLmRJOdvhM7o4uQBnwr8pzRK2sJWIqfg==}
@@ -729,12 +741,16 @@ packages:
   suffix-thumb@5.0.3:
     resolution: {integrity: sha512-d77avV91FwJkDA0juRQ19XjE1lE1cNCVIWS0ZRicXqdMN28yjO5LltzEkZBNAWS7qHpn37c1fU4PkIJ/rjJQEA==}
 
+  suffix-thumb@6.0.0:
+    resolution: {integrity: sha512-HsCTMLaupbob5ZG//ZW6PSj446tHT5kSJ1qXS5F/qO2Nt13uAn6ZLPhJQ/H6bN/jVQCb+pcqe2psEwy4Mp5+Vw==}
+    engines: {node: '>=18'}
+
   supports-preserve-symlinks-flag@1.0.0:
     resolution: {integrity: sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==}
     engines: {node: '>= 0.4'}
 
-  tap-dancer@0.4.3:
-    resolution: {integrity: sha512-mfLUXoXW9/YmidQc1WE19oebGk3rTs+rtL74FnOJmwbMDuSMivhqNz3fHgzVIEwYEeDFLmCsXon17gHiwjbRuQ==}
+  tap-dancer@0.4.4:
+    resolution: {integrity: sha512-4ktRjx22JvsEnmy16xJcm9ofGJpTGye1dOJDSUktosUFLlejWVZnI1QbDjgIa7IsWlaAB3n96W5LR6/riCALpA==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -884,6 +900,12 @@ snapshots:
       grad-school: 0.0.5
       suffix-thumb: 5.0.3
 
+  compromise@14.18.0:
+    dependencies:
+      efrt: 2.9.0
+      grad-school: 0.0.9
+      suffix-thumb: 6.0.0
+
   concat-map@0.0.1: {}
 
   data-view-buffer@1.0.2:
@@ -956,6 +978,8 @@ snapshots:
       gopd: 1.2.0
 
   efrt@2.7.0: {}
+
+  efrt@2.9.0: {}
 
   es-abstract-get@1.0.0:
     dependencies:
@@ -1142,6 +1166,8 @@ snapshots:
   gopd@1.2.0: {}
 
   grad-school@0.0.5: {}
+
+  grad-school@0.0.9: {}
 
   has-bigints@1.1.0: {}
 
@@ -1516,9 +1542,11 @@ snapshots:
 
   suffix-thumb@5.0.3: {}
 
+  suffix-thumb@6.0.0: {}
+
   supports-preserve-symlinks-flag@1.0.0: {}
 
-  tap-dancer@0.4.3:
+  tap-dancer@0.4.4:
     dependencies:
       tap-parser: 18.3.4
 
