@@ -1,0 +1,8 @@
+minimumReleaseAgeExclude:
+  - de-compromise@0.2.0
+  - es-compromise@0.4.0
+  - fr-compromise@0.4.0
+  - it-compromise@0.4.0
+  - ja-compromise@0.3.0
+  - pt-compromise@0.1.0
+  - ru-compromise@0.1.0
